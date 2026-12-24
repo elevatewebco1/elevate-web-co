@@ -331,3 +331,72 @@ footer p {
   object-fit: contain;
   display: block;
 }
+
+/* OUR PROCESS */
+.process {
+  padding: 90px 10%;
+  background: #f5f7f6;
+  text-align: center;
+}
+
+.process h2 {
+  color: #202522;
+  font-size: 36px;
+  max-width: 650px;
+  margin: 12px auto 18px;
+}
+
+.process-intro {
+  color: #68716b;
+  max-width: 600px;
+  margin: 0 auto 45px;
+  line-height: 1.7;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  text-align: left;
+}
+
+.process-card {
+  background: #ffffff;
+  padding: 32px;
+  border: 1px solid #e2e7e3;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(32, 37, 34, 0.05);
+}
+
+.process-number {
+  color: #87958b;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.process-card h3 {
+  color: #202522;
+  font-size: 21px;
+  margin: 18px 0 12px;
+}
+
+.process-card p {
+  color: #68716b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .process {
+    padding: 65px 7%;
+  }
+
+  .process h2 {
+    font-size: 28px;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+}
