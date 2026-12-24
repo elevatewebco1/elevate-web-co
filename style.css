@@ -332,71 +332,100 @@ footer p {
   display: block;
 }
 
+
 /* OUR PROCESS */
 .process {
-  padding: 90px 10%;
-  background: #f5f7f6;
+  padding: 100px 10%;
+  background: #202522;
+  color: #ffffff;
   text-align: center;
 }
 
+.process .eyebrow {
+  color: #a5b5a9;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
 .process h2 {
-  color: #202522;
-  font-size: 36px;
-  max-width: 650px;
-  margin: 12px auto 18px;
+  color: #ffffff;
+  font-size: 38px;
+  line-height: 1.2;
+  max-width: 680px;
+  margin: 15px auto;
 }
 
 .process-intro {
-  color: #68716b;
-  max-width: 600px;
-  margin: 0 auto 45px;
-  line-height: 1.7;
+  color: #c0c9c2;
+  max-width: 570px;
+  margin: 0 auto 55px;
+  line-height: 1.8;
 }
 
 .process-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1100px;
+  margin: 0 auto;
   text-align: left;
 }
 
 .process-card {
-  background: #ffffff;
-  padding: 32px;
-  border: 1px solid #e2e7e3;
-  border-radius: 10px;
-  box-shadow: 0 6px 20px rgba(32, 37, 34, 0.05);
+  background: #292f2b;
+  border: 1px solid #414a43;
+  border-radius: 12px;
+  padding: 35px 30px;
+  min-height: 230px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.process-card:hover {
+  transform: translateY(-5px);
+  border-color: #a5b5a9;
 }
 
 .process-number {
-  color: #87958b;
-  font-size: 14px;
+  display: inline-block;
+  color: #a5b5a9;
+  font-size: 13px;
   font-weight: 800;
   letter-spacing: 2px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #58645b;
 }
 
 .process-card h3 {
-  color: #202522;
+  color: #ffffff;
   font-size: 21px;
-  margin: 18px 0 12px;
+  margin: 24px 0 12px;
 }
 
 .process-card p {
-  color: #68716b;
-  font-size: 15px;
-  line-height: 1.7;
+  color: #c0c9c2;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
 }
 
 @media (max-width: 768px) {
   .process {
-    padding: 65px 7%;
+    padding: 70px 7%;
   }
 
   .process h2 {
-    font-size: 28px;
+    font-size: 29px;
   }
 
   .process-grid {
     grid-template-columns: 1fr;
+    gap: 18px;
   }
+
+  .process-card {
+    min-height: auto;
+  }
+}
+
 }
